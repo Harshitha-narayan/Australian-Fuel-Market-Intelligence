@@ -1,0 +1,14 @@
+Metric,Value
+Integrated daily station-fuel records,24567888.0
+Calendar days covered,2800.0
+States analysed,2.0
+Regional markets analysed,29.0
+Maximum forecasting predictors,32.0
+Hyperparameter configurations evaluated,64.0
+Feature ablation models evaluated,64.0
+Final forecasting candidates,40.0
+Selected forecasting models,8.0
+Total holdout forecasts,24200.0
+Selected model holdout forecasts,4840.0
+Selected tasks outperforming baseline (%),87.5
+Highest holdout MAE reduction (%),46.6529170359426

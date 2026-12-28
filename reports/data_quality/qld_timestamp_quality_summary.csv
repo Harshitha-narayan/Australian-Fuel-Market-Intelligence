@@ -1,0 +1,5 @@
+Metric,Before,After
+Total Records,1947908.0,1947908.0
+Source Month Mismatches,615828.0,0.0
+Mismatch Percentage,31.61,0.0
+Invalid Timestamps,0.0,0.0

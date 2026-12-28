@@ -1,0 +1,10 @@
+Metric,Count
+Total Records,81200
+Invalid Dates,0
+Duplicate Region-Date Records,0
+Missing Weather Measurements,0
+Minimum Temperature Above Maximum,0
+Mean Temperature Outside Range,0
+Negative Precipitation,0
+Negative Wind Speed,0
+Negative Wind Gusts,0

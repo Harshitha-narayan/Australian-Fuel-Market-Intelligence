@@ -1,0 +1,8 @@
+Validation_Check,Count
+Invalid Station IDs,0
+Invalid Postcodes,0
+Unmapped Fuel Types,0
+Invalid Numeric Prices,0
+Unavailable Fuel Events,16083
+Suspicious Prices,60
+Invalid Timestamps,0

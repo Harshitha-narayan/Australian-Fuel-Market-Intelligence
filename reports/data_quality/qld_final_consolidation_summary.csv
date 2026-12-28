@@ -1,0 +1,93 @@
+Source_Period,Source,Total_Records,Duplicate_Events,Conflicting_Events,Unavailable_Events,Suspicious_Prices,Eligible_Price_Events
+2019-01,Historical Extension,47002,587,1321,0,1,45680
+2019-02,Historical Extension,53612,1107,2369,5,0,51239
+2019-03,Historical Extension,49635,1,60,6,1,49571
+2019-04,Historical Extension,48993,0,56,4,102,48831
+2019-05,Historical Extension,63265,0,66,6,10,63161
+2019-06,Historical Extension,81008,1,128,7,5,80792
+2019-07,Historical Extension,77805,0,99,20,0,77584
+2019-08,Historical Extension,73994,0,129,6,0,73783
+2019-09,Historical Extension,67075,0,74,16,2,66917
+2019-10,Historical Extension,90353,2,110,21,2,90150
+2019-11,Historical Extension,97099,0,98,39,4,96899
+2019-12,Historical Extension,76022,1,80,95,4,75774
+2020-01,Historical Extension,76581,0,70,71,1,76389
+2020-02,Historical Extension,81482,0,68,83,4,81236
+2020-03,Historical Extension,73662,2,100,102,1,73415
+2020-04,Historical Extension,71192,0,104,51,25,70962
+2020-05,Historical Extension,49023,3,53,42,2,48896
+2020-06,Historical Extension,65717,4,106,300,3,65216
+2020-07,Historical Extension,75416,0,68,123,1,75121
+2020-08,Historical Extension,74714,0,48,351,0,74212
+2020-09,Historical Extension,72314,0,54,1034,0,71129
+2020-10,Historical Extension,70850,0,51,1218,1,69487
+2020-11,Historical Extension,72294,1,64,2408,0,69723
+2020-12,Historical Extension,76855,2,103,1669,2,74983
+2021-01,Historical Extension,77567,0,108,1789,2,75626
+2021-02,Historical Extension,67920,0,90,1201,5,66568
+2021-03,Historical Extension,58365,0,58,1814,3,56463
+2021-04,Historical Extension,66263,0,48,1597,10,64601
+2021-05,Historical Extension,67260,0,64,484,1,66688
+2021-06,Historical Extension,67909,4,50,357,4,67472
+2021-07,Historical Extension,70741,1,57,283,4,70377
+2021-08,Historical Extension,64594,0,82,114,0,64378
+2021-09,Historical Extension,52189,1,79,334,0,51758
+2021-10,Historical Extension,62141,0,68,477,1,61572
+2021-11,Historical Extension,46056,0,50,276,1,45706
+2021-12,Historical Extension,57708,2,74,440,0,57183
+2022-01,Historical Extension,48229,0,66,507,0,47640
+2022-02,Historical Extension,58989,0,54,445,0,58448
+2022-03,Historical Extension,104980,2,222,920,8,103765
+2022-04,Historical Extension,71950,0,72,723,2,71117
+2022-05,Historical Extension,65074,1,101,313,3,64611
+2022-06,Historical Extension,73452,0,90,474,149,72711
+2022-07,Historical Extension,85946,0,91,461,0,85373
+2022-08,Historical Extension,67620,1,121,278,0,67185
+2022-09,Historical Extension,47652,0,74,572,1,46969
+2022-10,Historical Extension,60924,0,90,619,0,60140
+2022-11,Historical Extension,66844,0,88,379,3,66350
+2022-12,Historical Extension,46629,0,84,523,1,45990
+2023-01,Existing Cleaned Dataset,50901,0,62,513,1,50272
+2023-02,Existing Cleaned Dataset,27338,0,50,387,0,26860
+2023-03,Existing Cleaned Dataset,44676,0,64,558,2,43998
+2023-04,Historical Extension,37664,0,76,438,1,37105
+2023-05,Historical Extension,61284,0,72,219,2,60943
+2023-06,Historical Extension,61906,0,80,428,1,61351
+2023-07,Historical Extension,54125,1,55,801,1,53219
+2023-08,Historical Extension,62172,0,112,622,1,61404
+2023-09,Historical Extension,54162,0,66,163,1,53902
+2023-10,Historical Extension,63484,0,86,219,1,63154
+2023-11,Historical Extension,49140,0,60,253,9,48791
+2023-12,Historical Extension,54138,0,42,402,5,53630
+2024-01,Existing Cleaned Dataset,39831,0,69,275,1,39452
+2024-02,Existing Cleaned Dataset,43738,0,46,158,2,43497
+2024-03,Existing Cleaned Dataset,45603,0,28,201,1,45343
+2024-04,Existing Cleaned Dataset,31439,0,42,272,8,31067
+2024-05,Existing Cleaned Dataset,67922,0,68,222,2,67566
+2024-06,Existing Cleaned Dataset,57511,0,48,231,1,57189
+2024-07,Existing Cleaned Dataset,55773,0,72,371,1,55254
+2024-08,Existing Cleaned Dataset,67854,0,42,236,1,67488
+2024-09,Existing Cleaned Dataset,59661,0,44,231,1,59354
+2024-10,Existing Cleaned Dataset,55788,0,64,338,1,55311
+2024-11,Existing Cleaned Dataset,48118,0,50,242,2,47770
+2024-12,Existing Cleaned Dataset,30255,0,52,275,0,29890
+2025-01,Existing Cleaned Dataset,54728,0,56,319,0,54284
+2025-02,Existing Cleaned Dataset,22128,0,50,339,10,21708
+2025-03,Existing Cleaned Dataset,29226,0,66,1141,0,28018
+2025-04,Existing Cleaned Dataset,29400,0,36,220,0,29139
+2025-05,Existing Cleaned Dataset,27616,0,44,176,0,27380
+2025-06,Existing Cleaned Dataset,44582,0,62,190,0,44286
+2025-07,Existing Cleaned Dataset,54799,0,64,222,4,54450
+2025-08,Existing Cleaned Dataset,47726,0,46,166,0,47502
+2025-09,Existing Cleaned Dataset,48090,0,36,198,2,47826
+2025-10,Existing Cleaned Dataset,62086,0,70,209,0,61791
+2025-11,Existing Cleaned Dataset,69264,0,46,322,1,68881
+2025-12,Existing Cleaned Dataset,69514,0,62,373,1,69078
+2026-01,Existing Cleaned Dataset,63531,0,85,345,0,63102
+2026-02,Existing Cleaned Dataset,33762,0,40,279,0,33443
+2026-03,Existing Cleaned Dataset,115811,0,244,1917,5,113653
+2026-04,Existing Cleaned Dataset,115571,0,161,1231,10,114173
+2026-05,Existing Cleaned Dataset,56586,0,56,805,2,55723
+2026-06,Existing Cleaned Dataset,72275,0,124,919,0,71232
+2026-07,Existing Cleaned Dataset,112550,0,151,1119,0,111283
+2026-08,Existing Cleaned Dataset,92243,0,130,1083,1,91032

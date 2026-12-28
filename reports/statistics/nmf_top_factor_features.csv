@@ -1,0 +1,16 @@
+Factor,Feature,Relative_Feature_Weight_Pct
+Factor_1,DSL_Wholesale_Correlation,25.786282062257282
+Factor_1,ULP_Wholesale_Correlation,24.30308131854234
+Factor_1,DSL_Log_Median_Stations,20.487098508747344
+Factor_1,ULP_Log_Median_Stations,18.600986376602556
+Factor_1,ULP_Daily_Volatility_CPL,4.936759672535152
+Factor_2,ULP_Wholesale_Correlation,15.972346340967192
+Factor_2,DSL_Mean_Premium_CPL,15.005388938241673
+Factor_2,ULP_Mean_Premium_CPL,14.65866900941442
+Factor_2,DSL_Mean_Price_Dispersion_CPL,13.788568254355601
+Factor_2,ULP_Mean_Brand_HHI,13.333109358797632
+Factor_3,DSL_Wholesale_Correlation,19.686011489647456
+Factor_3,DSL_Daily_Volatility_CPL,18.131393559112215
+Factor_3,DSL_Mean_Brand_HHI,14.733478513993948
+Factor_3,ULP_Mean_Brand_HHI,9.81647665033583
+Factor_3,ULP_Log_Median_Stations,9.813101063374532

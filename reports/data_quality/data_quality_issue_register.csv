@@ -1,0 +1,8 @@
+Issue_ID,Issue,Category,Priority,Proposed_Action,Status
+DQ001,Missing QLD source months,Completeness,High,Investigate official government source files,Open
+DQ002,Different historical coverage across states,Consistency,High,Use common dates for comparative analysis,Open
+DQ003,Missing historical fuel prices,Completeness,High,Investigate missingness patterns before imputation,Open
+DQ004,Different regional fuel series availability,Coverage,Medium,Preserve structural missingness,Open
+DQ005,Observation counts available only for ULP,Completeness,Medium,Avoid unsupported weighted analysis,Open
+DQ006,Different regional classifications,Geographical consistency,High,Investigate geographical harmonisation,Open
+DQ007,Encoded fuel price units,Standardisation,High,Convert prices to cents per litre,Open

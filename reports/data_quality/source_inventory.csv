@@ -1,0 +1,4 @@
+name,url,licence,licenceUrl,cadence
+FuelWatch historic retail prices (Western Australia),https://catalogue.data.wa.gov.au/dataset/fuelwatch-historic-fuel-prices,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,Daily; the current month's file is appended with yesterday's prices
+Fuel Price Reporting (Queensland),https://www.data.qld.gov.au/dataset/fuel-price-reporting-2026,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,Monthly
+"ABS Australian Statistical Geography Standard 2021, Statistical Area Level 4",https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs-edition-3,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,Five-yearly

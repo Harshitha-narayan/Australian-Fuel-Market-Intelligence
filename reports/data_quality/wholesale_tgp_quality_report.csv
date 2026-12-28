@@ -1,0 +1,7 @@
+Column,Data_Type,Missing_Count,Unique_Values,Missing_Percentage
+Date,datetime64[us],0,2000,0.0
+Perth_ULP_TGP,float64,0,797,0.0
+Brisbane_ULP_TGP,float64,0,815,0.0
+Perth_Diesel_TGP,float64,0,895,0.0
+Brisbane_Diesel_TGP,float64,0,902,0.0
+_merge,category,0,1,0.0

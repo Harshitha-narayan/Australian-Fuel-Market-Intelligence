@@ -1,0 +1,9 @@
+Metric,Value
+Total Source Files,92.0
+Total Parquet Partitions,92.0
+Total Source Records,7578120.0
+Total Master Records,7578120.0
+Records Lost,0.0
+Master Columns,13.0
+Total Parquet Size (MB),71.0
+Successful Partitions,92.0

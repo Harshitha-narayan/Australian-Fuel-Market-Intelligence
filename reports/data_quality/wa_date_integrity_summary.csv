@@ -1,0 +1,10 @@
+Metric,Value
+Total Records,7578120
+Monthly Partitions,92
+Invalid Dates,0
+Records Outside Expected Month,0
+Expected Reporting Days,2800
+Observed Reporting Days,2800
+Missing Reporting Days,0
+Earliest Date,2019-01-01 00:00:00
+Latest Date,2026-08-31 00:00:00

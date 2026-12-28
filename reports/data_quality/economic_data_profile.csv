@@ -1,0 +1,3 @@
+Dataset,Total_Records,Start_Date,End_Date,Missing_Values,Duplicate_Dates,Invalid_Dates
+Brent Crude Oil,1999,2019-01-02,2026-08-31,57,0,0
+AUD/USD,1999,2019-01-02,2026-08-31,84,0,0

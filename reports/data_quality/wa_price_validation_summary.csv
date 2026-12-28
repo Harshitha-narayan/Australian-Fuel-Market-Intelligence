@@ -1,0 +1,9 @@
+Metric,Value
+Total Records,7578120.0
+Numeric Conversion Failures,0.0
+Nonfinite Prices,0.0
+Zero Prices,0.0
+Negative Prices,0.0
+Positive Prices,7578120.0
+Minimum Price (CPL),69.9
+Maximum Price (CPL),450.0

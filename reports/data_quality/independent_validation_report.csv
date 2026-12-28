@@ -1,0 +1,8 @@
+Check,Expected,Actual,Passed,Status
+Regional file completeness,30,30,True,PASS
+Regional uniqueness,30,30,True,PASS
+Price and date alignment issues,0,0,True,PASS
+Duplicate fuel series,0,0,True,PASS
+Duplicate dates,0,0,True,PASS
+Missing calendar positions,0,0,True,PASS
+Chronological date ordering,True,True,True,PASS

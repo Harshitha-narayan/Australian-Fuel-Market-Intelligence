@@ -1,0 +1,30 @@
+State,Region,Expected_Days,Actual_Days,Missing_Days,Unexpected_Days
+QLD,Brisbane - East,2800,2800,0,0
+QLD,Brisbane - North,2800,2800,0,0
+QLD,Brisbane - South,2800,2800,0,0
+QLD,Brisbane - West,2800,2800,0,0
+QLD,Brisbane Inner City,2800,2800,0,0
+QLD,Cairns,2800,2800,0,0
+QLD,Central Queensland,2800,2800,0,0
+QLD,Darling Downs - Maranoa,2800,2800,0,0
+QLD,Gold Coast,2800,2800,0,0
+QLD,Ipswich,2800,2800,0,0
+QLD,Logan - Beaudesert,2800,2800,0,0
+QLD,Mackay - Isaac - Whitsunday,2800,2800,0,0
+QLD,Moreton Bay - North,2800,2800,0,0
+QLD,Moreton Bay - South,2800,2800,0,0
+QLD,Queensland - Outback,2800,2800,0,0
+QLD,Sunshine Coast,2800,2800,0,0
+QLD,Toowoomba,2800,2800,0,0
+QLD,Townsville,2800,2800,0,0
+QLD,Wide Bay,2800,2800,0,0
+WA,Gascoyne,2800,2800,0,0
+WA,Goldfields-Esperance,2800,2800,0,0
+WA,Great Southern,2800,2800,0,0
+WA,Kimberley,2800,2800,0,0
+WA,Metro,2800,2800,0,0
+WA,Mid-West,2800,2800,0,0
+WA,Peel,2800,2800,0,0
+WA,Pilbara,2800,2800,0,0
+WA,South-West,2800,2800,0,0
+WA,Wheatbelt,2800,2800,0,0

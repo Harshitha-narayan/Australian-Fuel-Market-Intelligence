@@ -1,0 +1,2 @@
+Dataset,Provider,Source_URL,File_Name,Local_Path,File_Size_MB,SHA256,Acquisition_Time_UTC,Status
+Historical Daily Terminal Gate Prices,Australian Institute of Petroleum,https://aip.com.au/wp-content/uploads/2026/12/AIP_TGP_Data_11-Dec-2026.xlsx,AIP_TGP_Data_11-Dec-2026.xlsx,.\data\raw\economic\wholesale\AIP_TGP_Data_11-Dec-2026.xlsx,0.61,0f1e94a8407125b517db521b7f7ff025ae55e03ee626f561501b4bce79ef92cc,2026-12-15T15:43:15.431883+00:00,Downloaded

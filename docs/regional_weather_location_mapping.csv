@@ -1,0 +1,31 @@
+State,Region,Location,Latitude,Longitude,Timezone,Mapping_Method
+QLD,Brisbane - East,Cleveland,-27.526,153.265,Australia/Brisbane,Representative town or suburb
+QLD,Brisbane - North,Chermside,-27.386,153.032,Australia/Brisbane,Representative town or suburb
+QLD,Brisbane - South,Mount Gravatt,-27.539,153.078,Australia/Brisbane,Representative town or suburb
+QLD,Brisbane - West,Indooroopilly,-27.5,152.973,Australia/Brisbane,Representative town or suburb
+QLD,Brisbane Inner City,Brisbane,-27.4698,153.0251,Australia/Brisbane,Representative town or suburb
+QLD,Cairns,Cairns,-16.9186,145.7781,Australia/Brisbane,Representative town or suburb
+QLD,Central Queensland,Rockhampton,-23.378,150.51,Australia/Brisbane,Representative town or suburb
+QLD,Darling Downs - Maranoa,Roma,-26.571,148.788,Australia/Brisbane,Representative town or suburb
+QLD,Gold Coast,Southport,-27.967,153.414,Australia/Brisbane,Representative town or suburb
+QLD,Ipswich,Ipswich,-27.614,152.76,Australia/Brisbane,Representative town or suburb
+QLD,Logan - Beaudesert,Beaudesert,-27.987,152.996,Australia/Brisbane,Representative town or suburb
+QLD,Mackay - Isaac - Whitsunday,Mackay,-21.141,149.186,Australia/Brisbane,Representative town or suburb
+QLD,Moreton Bay - North,Caboolture,-27.084,152.951,Australia/Brisbane,Representative town or suburb
+QLD,Moreton Bay - South,Strathpine,-27.305,152.989,Australia/Brisbane,Representative town or suburb
+QLD,Queensland - Outback,Longreach,-23.442,144.25,Australia/Brisbane,Representative town or suburb
+QLD,Queensland — unassigned,,,,Australia/Brisbane,No geographical assignment
+QLD,Sunshine Coast,Maroochydore,-26.654,153.09,Australia/Brisbane,Representative town or suburb
+QLD,Toowoomba,Toowoomba,-27.56,151.953,Australia/Brisbane,Representative town or suburb
+QLD,Townsville,Townsville,-19.259,146.817,Australia/Brisbane,Representative town or suburb
+QLD,Wide Bay,Bundaberg,-24.866,152.349,Australia/Brisbane,Representative town or suburb
+WA,Gascoyne,Carnarvon,-24.883,113.657,Australia/Perth,Representative town or suburb
+WA,Goldfields-Esperance,Kalgoorlie,-30.748,121.466,Australia/Perth,Representative town or suburb
+WA,Great Southern,Albany,-35.027,117.884,Australia/Perth,Representative town or suburb
+WA,Kimberley,Broome,-17.961,122.236,Australia/Perth,Representative town or suburb
+WA,Metro,Perth,-31.9505,115.8605,Australia/Perth,Representative town or suburb
+WA,Mid-West,Geraldton,-28.778,114.614,Australia/Perth,Representative town or suburb
+WA,Peel,Mandurah,-32.528,115.721,Australia/Perth,Representative town or suburb
+WA,Pilbara,Karratha,-20.736,116.846,Australia/Perth,Representative town or suburb
+WA,South-West,Bunbury,-33.327,115.641,Australia/Perth,Representative town or suburb
+WA,Wheatbelt,Northam,-31.654,116.671,Australia/Perth,Representative town or suburb

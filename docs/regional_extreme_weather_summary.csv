@@ -1,0 +1,30 @@
+State,Region,Total_Days,Extreme_Heat_Days,Heavy_Rainfall_Days,Strong_Wind_Days,Extreme_Weather_Days,Extreme_Weather_Pct
+QLD,Brisbane - East,2800,0,19,41,55,1.96
+QLD,Brisbane - North,2800,0,18,17,32,1.14
+QLD,Brisbane - South,2800,0,18,17,32,1.14
+QLD,Brisbane - West,2800,0,18,17,32,1.14
+QLD,Brisbane Inner City,2800,0,18,17,32,1.14
+QLD,Cairns,2800,0,57,38,91,3.25
+QLD,Central Queensland,2800,2,11,9,22,0.79
+QLD,Darling Downs - Maranoa,2800,16,3,7,26,0.93
+QLD,Gold Coast,2800,0,20,25,41,1.46
+QLD,Ipswich,2800,0,15,16,28,1.0
+QLD,Logan - Beaudesert,2800,0,17,37,51,1.82
+QLD,Mackay - Isaac - Whitsunday,2800,0,45,9,50,1.79
+QLD,Moreton Bay - North,2800,0,21,18,35,1.25
+QLD,Moreton Bay - South,2800,0,21,15,33,1.18
+QLD,Queensland - Outback,2800,157,4,2,163,5.82
+QLD,Sunshine Coast,2800,0,16,14,29,1.04
+QLD,Toowoomba,2800,0,8,38,45,1.61
+QLD,Townsville,2800,0,55,9,58,2.07
+QLD,Wide Bay,2800,0,9,4,12,0.43
+WA,Gascoyne,2800,16,0,72,86,3.07
+WA,Goldfields-Esperance,2800,84,0,147,218,7.79
+WA,Great Southern,2800,0,1,236,237,8.46
+WA,Kimberley,2800,0,15,23,29,1.04
+WA,Metro,2800,0,0,129,129,4.61
+WA,Mid-West,2800,59,1,99,157,5.61
+WA,Peel,2800,0,1,152,153,5.46
+WA,Pilbara,2800,1,13,46,50,1.79
+WA,South-West,2800,0,0,162,162,5.79
+WA,Wheatbelt,2800,37,0,91,128,4.57

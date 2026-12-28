@@ -1,0 +1,8 @@
+Step,Operation,Records_Before,Records_After,Records_Removed,Reason
+1,Quarantine empty business records,1947911,1947908,3,All business fields missing
+2,Identifier and text standardisation,1947908,1947908,0,Improve consistency
+3,Fuel and brand harmonisation,1947908,1947908,0,Standardise categorical values
+4,Price and timestamp transformation,1947908,1947908,0,Prepare for time-series analysis
+5,Format-specific timestamp correction,1947908,1947908,0,Corrected 615828 ambiguous date interpretations using explicit ISO and Australian date formats
+6,Redundant price event removal,1947908,1947896,12,Repeated station fuel price events
+7,Analytical quality flag creation,1947896,1947896,0,"Preserve and flag conflicting prices, suspicious prices and unavailable fuel events"

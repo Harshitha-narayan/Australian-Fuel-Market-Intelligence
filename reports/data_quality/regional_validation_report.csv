@@ -1,0 +1,173 @@
+Source_File,State,Region,Fuel_Type,Expected_Records,Actual_Records,Length_Match,Missing_Prices,Available_Prices,Min_Raw_Price,Max_Raw_Price,Missing_Percentage,Min_Price_CPL,Max_Price_CPL
+QLD-brisbane-east.json,QLD,Brisbane - East,ULP,2829,2829,True,90,2739,899.0,2599.0,3.18,89.9,259.9
+QLD-brisbane-east.json,QLD,Brisbane - East,DSL,2829,2829,True,90,2739,1179.0,3299.0,3.18,117.9,329.9
+QLD-brisbane-east.json,QLD,Brisbane - East,P95,2829,2829,True,90,2739,1029.0,2759.0,3.18,102.9,275.9
+QLD-brisbane-east.json,QLD,Brisbane - East,P98,2829,2829,True,90,2739,1109.0,2839.0,3.18,110.9,283.9
+QLD-brisbane-east.json,QLD,Brisbane - East,LPG,2829,2829,True,90,2739,799.0,1349.0,3.18,79.9,134.9
+QLD-brisbane-east.json,QLD,Brisbane - East,E10,2829,2829,True,90,2739,879.0,2579.0,3.18,87.9,257.9
+QLD-brisbane-inner-city.json,QLD,Brisbane Inner City,ULP,2829,2829,True,90,2739,899.0,2599.0,3.18,89.9,259.9
+QLD-brisbane-inner-city.json,QLD,Brisbane Inner City,DSL,2829,2829,True,90,2739,1159.0,3299.0,3.18,115.9,329.9
+QLD-brisbane-inner-city.json,QLD,Brisbane Inner City,P95,2829,2829,True,90,2739,1039.0,2769.0,3.18,103.9,276.9
+QLD-brisbane-inner-city.json,QLD,Brisbane Inner City,P98,2829,2829,True,90,2739,1109.0,2849.0,3.18,110.9,284.9
+QLD-brisbane-inner-city.json,QLD,Brisbane Inner City,LPG,2829,2829,True,90,2739,799.0,1199.0,3.18,79.9,119.9
+QLD-brisbane-inner-city.json,QLD,Brisbane Inner City,E10,2829,2829,True,90,2739,859.0,2579.0,3.18,85.9,257.9
+QLD-brisbane-north.json,QLD,Brisbane - North,ULP,2829,2829,True,90,2739,879.0,2599.0,3.18,87.9,259.9
+QLD-brisbane-north.json,QLD,Brisbane - North,DSL,2829,2829,True,90,2739,1149.0,3299.0,3.18,114.9,329.9
+QLD-brisbane-north.json,QLD,Brisbane - North,P95,2829,2829,True,90,2739,1009.0,2759.0,3.18,100.9,275.9
+QLD-brisbane-north.json,QLD,Brisbane - North,P98,2829,2829,True,90,2739,1089.0,2849.0,3.18,108.9,284.9
+QLD-brisbane-north.json,QLD,Brisbane - North,LPG,2829,2829,True,90,2739,799.0,1199.0,3.18,79.9,119.9
+QLD-brisbane-north.json,QLD,Brisbane - North,E10,2829,2829,True,90,2739,859.0,2579.0,3.18,85.9,257.9
+QLD-brisbane-south.json,QLD,Brisbane - South,ULP,2829,2829,True,90,2739,864.0,2599.0,3.18,86.4,259.9
+QLD-brisbane-south.json,QLD,Brisbane - South,DSL,2829,2829,True,90,2739,1139.0,3259.0,3.18,113.9,325.9
+QLD-brisbane-south.json,QLD,Brisbane - South,P95,2829,2829,True,90,2739,999.0,2759.0,3.18,99.9,275.9
+QLD-brisbane-south.json,QLD,Brisbane - South,P98,2829,2829,True,90,2739,1079.0,2849.0,3.18,107.9,284.9
+QLD-brisbane-south.json,QLD,Brisbane - South,LPG,2829,2829,True,90,2739,799.0,1329.0,3.18,79.9,132.9
+QLD-brisbane-south.json,QLD,Brisbane - South,E10,2829,2829,True,90,2739,834.0,2579.0,3.18,83.4,257.9
+QLD-brisbane-west.json,QLD,Brisbane - West,ULP,2829,2829,True,90,2739,879.0,2599.0,3.18,87.9,259.9
+QLD-brisbane-west.json,QLD,Brisbane - West,DSL,2829,2829,True,90,2739,1199.0,3277.0,3.18,119.9,327.7
+QLD-brisbane-west.json,QLD,Brisbane - West,P95,2829,2829,True,90,2739,1009.0,2759.0,3.18,100.9,275.9
+QLD-brisbane-west.json,QLD,Brisbane - West,P98,2829,2829,True,90,2739,1089.0,2839.0,3.18,108.9,283.9
+QLD-brisbane-west.json,QLD,Brisbane - West,LPG,2829,2829,True,456,2373,819.0,1339.0,16.12,81.9,133.9
+QLD-brisbane-west.json,QLD,Brisbane - West,E10,2829,2829,True,90,2739,859.0,2579.0,3.18,85.9,257.9
+QLD-cairns.json,QLD,Cairns,ULP,2829,2829,True,90,2739,1059.0,2599.0,3.18,105.9,259.9
+QLD-cairns.json,QLD,Cairns,DSL,2829,2829,True,90,2739,1179.0,3265.0,3.18,117.9,326.5
+QLD-cairns.json,QLD,Cairns,P95,2829,2829,True,90,2739,1214.0,2749.0,3.18,121.4,274.9
+QLD-cairns.json,QLD,Cairns,P98,2829,2829,True,90,2739,1269.0,2859.0,3.18,126.9,285.9
+QLD-cairns.json,QLD,Cairns,LPG,2829,2829,True,375,2454,949.0,2097.0,13.26,94.9,209.7
+QLD-cairns.json,QLD,Cairns,E10,2829,2829,True,90,2739,1029.0,2575.0,3.18,102.9,257.5
+QLD-central-queensland.json,QLD,Central Queensland,ULP,2829,2829,True,90,2739,959.0,2599.0,3.18,95.9,259.9
+QLD-central-queensland.json,QLD,Central Queensland,DSL,2829,2829,True,90,2739,1129.0,3279.0,3.18,112.9,327.9
+QLD-central-queensland.json,QLD,Central Queensland,P95,2829,2829,True,90,2739,1129.0,2759.0,3.18,112.9,275.9
+QLD-central-queensland.json,QLD,Central Queensland,P98,2829,2829,True,90,2739,1169.0,2859.0,3.18,116.9,285.9
+QLD-central-queensland.json,QLD,Central Queensland,LPG,2829,2829,True,465,2364,869.0,1379.0,16.44,86.9,137.9
+QLD-central-queensland.json,QLD,Central Queensland,E10,2829,2829,True,90,2739,935.0,2575.0,3.18,93.5,257.5
+QLD-darling-downs-maranoa.json,QLD,Darling Downs - Maranoa,ULP,2829,2829,True,90,2739,1029.0,2595.0,3.18,102.9,259.5
+QLD-darling-downs-maranoa.json,QLD,Darling Downs - Maranoa,DSL,2829,2829,True,90,2739,1159.0,3259.0,3.18,115.9,325.9
+QLD-darling-downs-maranoa.json,QLD,Darling Downs - Maranoa,P95,2829,2829,True,90,2739,1184.0,2698.0,3.18,118.4,269.8
+QLD-darling-downs-maranoa.json,QLD,Darling Downs - Maranoa,P98,2829,2829,True,90,2739,1209.0,2819.0,3.18,120.9,281.9
+QLD-darling-downs-maranoa.json,QLD,Darling Downs - Maranoa,LPG,2829,2829,True,125,2704,799.0,1449.0,4.42,79.9,144.9
+QLD-darling-downs-maranoa.json,QLD,Darling Downs - Maranoa,E10,2829,2829,True,90,2739,979.0,2519.0,3.18,97.9,251.9
+QLD-gold-coast.json,QLD,Gold Coast,ULP,2829,2829,True,90,2739,839.0,2599.0,3.18,83.9,259.9
+QLD-gold-coast.json,QLD,Gold Coast,DSL,2829,2829,True,90,2739,1159.0,3299.0,3.18,115.9,329.9
+QLD-gold-coast.json,QLD,Gold Coast,P95,2829,2829,True,90,2739,989.0,2759.0,3.18,98.9,275.9
+QLD-gold-coast.json,QLD,Gold Coast,P98,2829,2829,True,90,2739,1049.0,2839.0,3.18,104.9,283.9
+QLD-gold-coast.json,QLD,Gold Coast,LPG,2829,2829,True,90,2739,789.0,1299.0,3.18,78.9,129.9
+QLD-gold-coast.json,QLD,Gold Coast,E10,2829,2829,True,90,2739,819.0,2579.0,3.18,81.9,257.9
+QLD-ipswich.json,QLD,Ipswich,ULP,2829,2829,True,90,2739,882.0,2599.0,3.18,88.2,259.9
+QLD-ipswich.json,QLD,Ipswich,DSL,2829,2829,True,90,2739,1139.0,3265.0,3.18,113.9,326.5
+QLD-ipswich.json,QLD,Ipswich,P95,2829,2829,True,90,2739,1009.0,2749.0,3.18,100.9,274.9
+QLD-ipswich.json,QLD,Ipswich,P98,2829,2829,True,90,2739,1088.0,2839.0,3.18,108.8,283.9
+QLD-ipswich.json,QLD,Ipswich,LPG,2829,2829,True,90,2739,799.0,1214.0,3.18,79.9,121.4
+QLD-ipswich.json,QLD,Ipswich,E10,2829,2829,True,90,2739,859.0,2579.0,3.18,85.9,257.9
+QLD-logan-beaudesert.json,QLD,Logan - Beaudesert,ULP,2829,2829,True,90,2739,879.0,2599.0,3.18,87.9,259.9
+QLD-logan-beaudesert.json,QLD,Logan - Beaudesert,DSL,2829,2829,True,90,2739,1139.0,3297.0,3.18,113.9,329.7
+QLD-logan-beaudesert.json,QLD,Logan - Beaudesert,P95,2829,2829,True,90,2739,1009.0,2759.0,3.18,100.9,275.9
+QLD-logan-beaudesert.json,QLD,Logan - Beaudesert,P98,2829,2829,True,90,2739,1079.0,2839.0,3.18,107.9,283.9
+QLD-logan-beaudesert.json,QLD,Logan - Beaudesert,LPG,2829,2829,True,90,2739,799.0,1199.0,3.18,79.9,119.9
+QLD-logan-beaudesert.json,QLD,Logan - Beaudesert,E10,2829,2829,True,90,2739,859.0,2579.0,3.18,85.9,257.9
+QLD-mackay-isaac-whitsunday.json,QLD,Mackay - Isaac - Whitsunday,ULP,2829,2829,True,90,2739,997.0,2599.0,3.18,99.7,259.9
+QLD-mackay-isaac-whitsunday.json,QLD,Mackay - Isaac - Whitsunday,DSL,2829,2829,True,90,2739,1139.0,3279.0,3.18,113.9,327.9
+QLD-mackay-isaac-whitsunday.json,QLD,Mackay - Isaac - Whitsunday,P95,2829,2829,True,90,2739,1124.0,2749.0,3.18,112.4,274.9
+QLD-mackay-isaac-whitsunday.json,QLD,Mackay - Isaac - Whitsunday,P98,2829,2829,True,90,2739,1193.0,2849.0,3.18,119.3,284.9
+QLD-mackay-isaac-whitsunday.json,QLD,Mackay - Isaac - Whitsunday,LPG,2829,2829,True,517,2312,899.0,1499.0,18.28,89.9,149.9
+QLD-mackay-isaac-whitsunday.json,QLD,Mackay - Isaac - Whitsunday,E10,2829,2829,True,90,2739,979.0,2559.0,3.18,97.9,255.9
+QLD-moreton-bay-north.json,QLD,Moreton Bay - North,ULP,2829,2829,True,90,2739,879.0,2599.0,3.18,87.9,259.9
+QLD-moreton-bay-north.json,QLD,Moreton Bay - North,DSL,2829,2829,True,90,2739,1159.0,3259.0,3.18,115.9,325.9
+QLD-moreton-bay-north.json,QLD,Moreton Bay - North,P95,2829,2829,True,90,2739,1009.0,2759.0,3.18,100.9,275.9
+QLD-moreton-bay-north.json,QLD,Moreton Bay - North,P98,2829,2829,True,90,2739,1079.0,2839.0,3.18,107.9,283.9
+QLD-moreton-bay-north.json,QLD,Moreton Bay - North,LPG,2829,2829,True,90,2739,799.0,1199.0,3.18,79.9,119.9
+QLD-moreton-bay-north.json,QLD,Moreton Bay - North,E10,2829,2829,True,90,2739,859.0,2579.0,3.18,85.9,257.9
+QLD-moreton-bay-south.json,QLD,Moreton Bay - South,ULP,2829,2829,True,90,2739,879.0,2599.0,3.18,87.9,259.9
+QLD-moreton-bay-south.json,QLD,Moreton Bay - South,DSL,2829,2829,True,90,2739,1144.0,3299.0,3.18,114.4,329.9
+QLD-moreton-bay-south.json,QLD,Moreton Bay - South,P95,2829,2829,True,90,2739,1013.0,2759.0,3.18,101.3,275.9
+QLD-moreton-bay-south.json,QLD,Moreton Bay - South,P98,2829,2829,True,90,2739,1079.0,2849.0,3.18,107.9,284.9
+QLD-moreton-bay-south.json,QLD,Moreton Bay - South,LPG,2829,2829,True,90,2739,799.0,1199.0,3.18,79.9,119.9
+QLD-moreton-bay-south.json,QLD,Moreton Bay - South,E10,2829,2829,True,90,2739,859.0,2579.0,3.18,85.9,257.9
+QLD-queensland-outback.json,QLD,Queensland - Outback,ULP,2829,2829,True,90,2739,1309.0,2740.0,3.18,130.9,274.0
+QLD-queensland-outback.json,QLD,Queensland - Outback,DSL,2829,2829,True,90,2739,1257.0,3359.0,3.18,125.7,335.9
+QLD-queensland-outback.json,QLD,Queensland - Outback,P95,2829,2829,True,90,2739,1407.0,2914.0,3.18,140.7,291.4
+QLD-queensland-outback.json,QLD,Queensland - Outback,P98,2829,2829,True,90,2739,1460.0,2960.0,3.18,146.0,296.0
+QLD-queensland-outback.json,QLD,Queensland - Outback,LPG,2829,2829,True,789,2040,1044.0,1320.0,27.89,104.4,132.0
+QLD-queensland-outback.json,QLD,Queensland - Outback,E10,2829,2829,True,92,2737,1125.0,2619.0,3.25,112.5,261.9
+QLD-queensland-unassigned.json,QLD,Queensland — unassigned,ULP,2829,2829,True,496,2333,939.0,2359.0,17.53,93.9,235.9
+QLD-queensland-unassigned.json,QLD,Queensland — unassigned,P95,2829,2829,True,496,2333,1069.0,2509.0,17.53,106.9,250.9
+QLD-queensland-unassigned.json,QLD,Queensland — unassigned,P98,2829,2829,True,496,2333,1149.0,2589.0,17.53,114.9,258.9
+QLD-queensland-unassigned.json,QLD,Queensland — unassigned,E10,2829,2829,True,496,2333,919.0,2339.0,17.53,91.9,233.9
+QLD-sunshine-coast.json,QLD,Sunshine Coast,ULP,2829,2829,True,90,2739,920.0,2599.0,3.18,92.0,259.9
+QLD-sunshine-coast.json,QLD,Sunshine Coast,DSL,2829,2829,True,90,2739,1109.0,3289.0,3.18,110.9,328.9
+QLD-sunshine-coast.json,QLD,Sunshine Coast,P95,2829,2829,True,90,2739,1055.0,2759.0,3.18,105.5,275.9
+QLD-sunshine-coast.json,QLD,Sunshine Coast,P98,2829,2829,True,90,2739,1129.0,2849.0,3.18,112.9,284.9
+QLD-sunshine-coast.json,QLD,Sunshine Coast,LPG,2829,2829,True,90,2739,799.0,1219.0,3.18,79.9,121.9
+QLD-sunshine-coast.json,QLD,Sunshine Coast,E10,2829,2829,True,90,2739,899.0,2579.0,3.18,89.9,257.9
+QLD-toowoomba.json,QLD,Toowoomba,ULP,2829,2829,True,90,2739,899.0,2599.0,3.18,89.9,259.9
+QLD-toowoomba.json,QLD,Toowoomba,DSL,2829,2829,True,90,2739,1139.0,3275.0,3.18,113.9,327.5
+QLD-toowoomba.json,QLD,Toowoomba,P95,2829,2829,True,90,2739,1029.0,2749.0,3.18,102.9,274.9
+QLD-toowoomba.json,QLD,Toowoomba,P98,2829,2829,True,90,2739,1109.0,2839.0,3.18,110.9,283.9
+QLD-toowoomba.json,QLD,Toowoomba,LPG,2829,2829,True,272,2557,784.0,1219.0,9.61,78.4,121.9
+QLD-toowoomba.json,QLD,Toowoomba,E10,2829,2829,True,90,2739,879.0,2579.0,3.18,87.9,257.9
+QLD-townsville.json,QLD,Townsville,ULP,2829,2829,True,90,2739,999.0,2599.0,3.18,99.9,259.9
+QLD-townsville.json,QLD,Townsville,DSL,2829,2829,True,90,2739,1139.0,3269.0,3.18,113.9,326.9
+QLD-townsville.json,QLD,Townsville,P95,2829,2829,True,90,2739,1169.0,2764.0,3.18,116.9,276.4
+QLD-townsville.json,QLD,Townsville,P98,2829,2829,True,90,2739,1219.0,2834.0,3.18,121.9,283.4
+QLD-townsville.json,QLD,Townsville,LPG,2829,2829,True,679,2150,799.0,1437.0,24.0,79.9,143.7
+QLD-townsville.json,QLD,Townsville,E10,2829,2829,True,90,2739,979.0,2579.0,3.18,97.9,257.9
+QLD-wide-bay.json,QLD,Wide Bay,ULP,2829,2829,True,90,2739,959.0,2599.0,3.18,95.9,259.9
+QLD-wide-bay.json,QLD,Wide Bay,DSL,2829,2829,True,90,2739,1129.0,3259.0,3.18,112.9,325.9
+QLD-wide-bay.json,QLD,Wide Bay,P95,2829,2829,True,90,2739,1089.0,2749.0,3.18,108.9,274.9
+QLD-wide-bay.json,QLD,Wide Bay,P98,2829,2829,True,90,2739,1159.0,2829.0,3.18,115.9,282.9
+QLD-wide-bay.json,QLD,Wide Bay,LPG,2829,2829,True,90,2739,884.0,1379.0,3.18,88.4,137.9
+QLD-wide-bay.json,QLD,Wide Bay,E10,2829,2829,True,90,2739,899.0,2569.0,3.18,89.9,256.9
+WA-gascoyne.json,WA,Gascoyne,ULP,9407,9407,True,0,9407,939.0,2779.0,0.0,93.9,277.9
+WA-gascoyne.json,WA,Gascoyne,DSL,9407,9407,True,0,9407,915.0,3362.0,0.0,91.5,336.2
+WA-gascoyne.json,WA,Gascoyne,P95,9407,9407,True,1,9406,989.0,2969.0,0.01,98.9,296.9
+WA-gascoyne.json,WA,Gascoyne,P98,9407,9407,True,309,9098,1019.0,3009.0,3.28,101.9,300.9
+WA-gascoyne.json,WA,Gascoyne,LPG,9407,9407,True,526,8881,599.0,1729.0,5.59,59.9,172.9
+WA-goldfields-esperance.json,WA,Goldfields-Esperance,ULP,9407,9407,True,0,9407,899.0,2659.0,0.0,89.9,265.9
+WA-goldfields-esperance.json,WA,Goldfields-Esperance,DSL,9407,9407,True,0,9407,919.0,3299.0,0.0,91.9,329.9
+WA-goldfields-esperance.json,WA,Goldfields-Esperance,P95,9407,9407,True,0,9407,952.0,2819.0,0.0,95.2,281.9
+WA-goldfields-esperance.json,WA,Goldfields-Esperance,P98,9407,9407,True,175,9232,959.0,2889.0,1.86,95.9,288.9
+WA-goldfields-esperance.json,WA,Goldfields-Esperance,LPG,9407,9407,True,835,8572,559.0,1629.0,8.88,55.9,162.9
+WA-goldfields-esperance.json,WA,Goldfields-Esperance,E10,9407,9407,True,7876,1531,1207.0,1547.0,83.72,120.7,154.7
+WA-great-southern.json,WA,Great Southern,ULP,9407,9407,True,0,9407,899.0,2639.0,0.0,89.9,263.9
+WA-great-southern.json,WA,Great Southern,DSL,9407,9407,True,0,9407,899.0,3299.0,0.0,89.9,329.9
+WA-great-southern.json,WA,Great Southern,P95,9407,9407,True,0,9407,948.0,2789.0,0.0,94.8,278.9
+WA-great-southern.json,WA,Great Southern,P98,9407,9407,True,188,9219,946.0,2860.0,2.0,94.6,286.0
+WA-great-southern.json,WA,Great Southern,LPG,9407,9407,True,592,8815,478.0,1539.0,6.29,47.8,153.9
+WA-great-southern.json,WA,Great Southern,E10,9407,9407,True,7928,1479,1103.0,1549.0,84.28,110.3,154.9
+WA-kimberley.json,WA,Kimberley,ULP,9407,9407,True,0,9407,938.0,2843.0,0.0,93.8,284.3
+WA-kimberley.json,WA,Kimberley,DSL,9407,9407,True,0,9407,929.0,3359.0,0.0,92.9,335.9
+WA-kimberley.json,WA,Kimberley,P95,9407,9407,True,407,9000,1055.0,3034.0,4.33,105.5,303.4
+WA-kimberley.json,WA,Kimberley,P98,9407,9407,True,4342,5065,1459.0,3095.0,46.16,145.9,309.5
+WA-kimberley.json,WA,Kimberley,LPG,9407,9407,True,1523,7884,739.0,1574.0,16.19,73.9,157.4
+WA-metro.json,WA,Metro,ULP,9407,9407,True,0,9407,762.0,2599.0,0.0,76.2,259.9
+WA-metro.json,WA,Metro,DSL,9407,9407,True,0,9407,839.0,3249.0,0.0,83.9,324.9
+WA-metro.json,WA,Metro,P95,9407,9407,True,0,9407,812.0,2749.0,0.0,81.2,274.9
+WA-metro.json,WA,Metro,P98,9407,9407,True,20,9387,817.0,2849.0,0.21,81.7,284.9
+WA-metro.json,WA,Metro,LPG,9407,9407,True,0,9407,299.0,1595.0,0.0,29.9,159.5
+WA-metro.json,WA,Metro,E10,9407,9407,True,7840,1567,935.0,1585.0,83.34,93.5,158.5
+WA-mid-west.json,WA,Mid-West,ULP,9407,9407,True,0,9407,909.0,2658.0,0.0,90.9,265.8
+WA-mid-west.json,WA,Mid-West,DSL,9407,9407,True,0,9407,913.0,3299.0,0.0,91.3,329.9
+WA-mid-west.json,WA,Mid-West,P95,9407,9407,True,0,9407,958.0,2732.0,0.0,95.8,273.2
+WA-mid-west.json,WA,Mid-West,P98,9407,9407,True,174,9233,979.0,2894.0,1.85,97.9,289.4
+WA-mid-west.json,WA,Mid-West,LPG,9407,9407,True,5,9402,559.0,1874.0,0.05,55.9,187.4
+WA-mid-west.json,WA,Mid-West,E10,9407,9407,True,7879,1528,967.0,1547.0,83.76,96.7,154.7
+WA-peel.json,WA,Peel,ULP,9407,9407,True,0,9407,775.0,2599.0,0.0,77.5,259.9
+WA-peel.json,WA,Peel,DSL,9407,9407,True,0,9407,839.0,3269.0,0.0,83.9,326.9
+WA-peel.json,WA,Peel,P95,9407,9407,True,0,9407,819.0,2819.0,0.0,81.9,281.9
+WA-peel.json,WA,Peel,P98,9407,9407,True,20,9387,813.0,2849.0,0.21,81.3,284.9
+WA-peel.json,WA,Peel,LPG,9407,9407,True,12,9395,299.0,1595.0,0.13,29.9,159.5
+WA-pilbara.json,WA,Pilbara,ULP,9407,9407,True,0,9407,935.0,2739.0,0.0,93.5,273.9
+WA-pilbara.json,WA,Pilbara,DSL,9407,9407,True,0,9407,926.0,3319.0,0.0,92.6,331.9
+WA-pilbara.json,WA,Pilbara,P95,9407,9407,True,2,9405,966.0,2874.0,0.02,96.6,287.4
+WA-pilbara.json,WA,Pilbara,P98,9407,9407,True,4594,4813,1558.0,2984.0,48.84,155.8,298.4
+WA-pilbara.json,WA,Pilbara,LPG,9407,9407,True,764,8643,689.0,1749.0,8.12,68.9,174.9
+WA-south-west.json,WA,South-West,ULP,9407,9407,True,0,9407,855.0,2599.0,0.0,85.5,259.9
+WA-south-west.json,WA,South-West,DSL,9407,9407,True,0,9407,879.0,3269.0,0.0,87.9,326.9
+WA-south-west.json,WA,South-West,P95,9407,9407,True,0,9407,895.0,2749.0,0.0,89.5,274.9
+WA-south-west.json,WA,South-West,P98,9407,9407,True,86,9321,799.0,2829.0,0.91,79.9,282.9
+WA-south-west.json,WA,South-West,LPG,9407,9407,True,0,9407,439.0,1795.0,0.0,43.9,179.5
+WA-wheatbelt.json,WA,Wheatbelt,ULP,9407,9407,True,0,9407,819.0,2599.0,0.0,81.9,259.9
+WA-wheatbelt.json,WA,Wheatbelt,DSL,9407,9407,True,0,9407,839.0,3239.0,0.0,83.9,323.9
+WA-wheatbelt.json,WA,Wheatbelt,P95,9407,9407,True,1,9406,907.0,2785.0,0.01,90.7,278.5
+WA-wheatbelt.json,WA,Wheatbelt,P98,9407,9407,True,233,9174,879.0,2837.0,2.48,87.9,283.7
+WA-wheatbelt.json,WA,Wheatbelt,LPG,9407,9407,True,3,9404,469.0,2399.0,0.03,46.9,239.9
