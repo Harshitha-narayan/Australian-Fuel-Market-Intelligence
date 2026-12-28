@@ -79,7 +79,7 @@ This illustrates why a single weekday-based consumer strategy should not be assu
 
 ### 2. Regional markets face different price burdens
 
-Fuel price premiums were geographically uneven. In the regional benchmarking analysis, Kimberley recorded premiums of approximately **36.1¢/L for ULP** and **28.8¢/L for diesel** relative to the applicable state benchmark. Queensland Outback showed corresponding premiums of approximately **16.8¢/L** and **13.9¢/L**.
+Fuel price premiums were geographically uneven. In the regional benchmarking analysis, Kimberley recorded premiums of approximately **36.1¢/L for ULP** and **28.8¢/L for diesel** relative to the respective metropolitan benchmark. Queensland Outback showed corresponding premiums of approximately **16.8¢/L** and **13.9¢/L**.
 
 ![Regional fuel price premiums](reports/eda/figures/07_regional_price_premiums.png)
 
